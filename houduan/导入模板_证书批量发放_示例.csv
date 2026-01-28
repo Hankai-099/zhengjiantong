@@ -1,0 +1,3 @@
+holder_name,identifier,mobile,email,issuing_dept_name,title,why_awarded,photo,custom_serial_no,seal_required,extra_field_activity
+张三,20260123,13800000002,zs@xxu.edu.cn,学院学生工作办公室,优秀志愿者证书,在2026年志愿服务活动中表现突出，特授予此证。,file_id:501,,Y,2026迎新志愿活动
+李四,20260124,13800000003,ls@xxu.edu.cn,学院学生工作办公室,,在院级竞赛中获得一等奖。,file_id:502,CS-EXC-2026-000001,Y,院级编程竞赛

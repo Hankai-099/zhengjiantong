@@ -1,0 +1,55 @@
+{
+  "info": {
+    "name": "证书通 v1.5 联调",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "health",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base}}/health",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "send_code_sms",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{base}}/auth/send_code",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "auth",
+            "send_code"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"purpose\": \"login_admin\", \"channel\": \"sms\", \"target\": \"13800000001\"}"
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:3000"
+    }
+  ]
+}

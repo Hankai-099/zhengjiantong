@@ -1,0 +1,69 @@
+{
+  "page_size": "A4",
+  "units": "pt",
+  "elements": [
+    {
+      "type": "text",
+      "field": "title",
+      "x": 72,
+      "y": 760,
+      "font_size": 26,
+      "font_weight": "bold",
+      "align": "center",
+      "w": 451
+    },
+    {
+      "type": "text",
+      "field": "holder_name",
+      "x": 120,
+      "y": 670,
+      "font_size": 18,
+      "align": "left"
+    },
+    {
+      "type": "image",
+      "field": "holder_photo",
+      "x": 72,
+      "y": 560,
+      "w": 120,
+      "h": 160,
+      "fit": "cover"
+    },
+    {
+      "type": "text",
+      "field": "issuing_org_name",
+      "x": 72,
+      "y": 180,
+      "font_size": 12
+    },
+    {
+      "type": "text",
+      "field": "issuing_dept_name",
+      "x": 72,
+      "y": 160,
+      "font_size": 12
+    },
+    {
+      "type": "text",
+      "field": "serial_no",
+      "x": 72,
+      "y": 140,
+      "font_size": 10
+    },
+    {
+      "type": "text",
+      "field": "check_code",
+      "x": 72,
+      "y": 125,
+      "font_size": 10
+    },
+    {
+      "type": "qrcode",
+      "field": "verify_url",
+      "x": 450,
+      "y": 120,
+      "w": 110,
+      "h": 110
+    }
+  ]
+}
